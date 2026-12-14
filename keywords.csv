@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew,continent,gnd,geonames,latitude,longitude,geotype,country,ipcc
-'British Indian Ocean Territory',en,British Indian Ocean Territory,#3e18d9,#3e18d9,2,0.504918849982,INDIAN,4480858-6,1282588,-6.000000000000,72.000000000000,A,British Indian Ocean Territory,EIO
 'USA',en,Brazil,#16c71d,#16c71d,3,0.491224960191,SOUTH-AMERICA,4078704-7,6255150,-14.604850000000,-57.656250000000,L,Brazil,SAM
 'England',en,United Kingdom,#89f1ed,#89f1ed,3,0.488526233885,NORTH-AMERICA,4014770-8,11919979,44.000000000000,-71.000000000000,L,United States,ENA
 'United States of America',en,United States,#a5ed5d,#a5ed5d,3,0.487933489676,NORTH-AMERICA,4078704-7,11887752,33.458760000000,-90.150810000000,L,United States,CNA
@@ -67,6 +66,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew,continent,gnd
 'NEW YORK',en,United States,#8aee6c,#8aee6c,2,0.431846450263,NORTH-AMERICA,4042011-5,5128581,40.714270000000,-74.005970000000,P,United States,ENA
 'Morocco',en,Morocco,#53ebd2,#53ebd2,3,0.430427814644,AFRICA,4037680-1,2542007,28.500000000000,-10.000000000000,A,Morocco,SAH
 'VATICAN CITY',en,Vatican,#6ed4ee,#6ed4ee,3,0.429267134703,EUROPE-AFRICA,4062404-3,6691831,41.902680000000,12.454140000000,P,Vatican,MED
+'British Indian Ocean Territory',en,British Indian Ocean Territory,#3e18d9,#3e18d9,1,0.429181262485,INDIAN,4480858-6,1282588,-6.000000000000,72.000000000000,A,British Indian Ocean Territory,EIO
 'United Arab Emirates',en,United Arab Emirates,#4958ea,#4958ea,3,0.414150323438,ASIA,4062742-1,290557,23.750000000000,54.500000000000,A,United Arab Emirates,ARP
 'Niue',en,Niue,#be3115,#be3115,2,0.414071075924,PACIFIC,4293521-0,4036232,-19.033330000000,-169.866670000000,A,Niue,SPO
 'Hollywood',en,United States,#83eb4e,#83eb4e,3,0.412339129569,NORTH-AMERICA,4408912-0,4158928,26.011200000000,-80.149490000000,P,United States,ENA
